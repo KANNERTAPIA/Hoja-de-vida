@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mi - Formularios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header y navegación -->
+    <header class="header">
+        <a href="index.html" class="logo">S1MPLEッ</a>
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="pagina1.html">Sobre mi</a>
+            <a href="pagina2.html">Estudios</a>
+            <a href="pagina3.html">Referencias</a>
+            <a href="pagina4.html" class="activado">Formularios</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- CONTENEDOR DE FORMULARIOS -->
+        <div class="form-container">
+
+            <!-- FORMULARIO 1: DATOS PERSONALES -->
+            <section class="form-section anim-left">
+                <form action="/action_page.php">
+                    <fieldset>
+                        <legend>DATOS PERSONALES</legend>
+
+                        <label for="rol">Selecciona tu rol:</label>
+                        <select id="rol" name="rol">
+                            <option value="Apr">Aprendiz</option>
+                            <option value="Ins">Instructor</option>
+                        </select>
+
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre">
+
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="apellido">
+
+                        <p>Escoge tu género:</p>
+                        <label><input type="radio" id="masculino" name="genero" value="masculino"> Masculino</label>
+                        <label><input type="radio" id="femenino" name="genero" value="femenino"> Femenino</label>
+
+                        <label for="correo">Correo:</label>
+                        <input type="email" id="correo" name="correo">
+
+                        <label for="fechna">Fecha de nacimiento:</label>
+                        <input type="date" id="fechna" name="fecha_nacimiento">
+
+                        <label for="direccion">Dirección:</label>
+                        <textarea id="direccion" name="direccion" placeholder="Dónde vivo"></textarea>
+
+                        <button type="submit">Enviar</button>
+                    </fieldset>
+                </form>
+            </section>
+
+            <!-- FORMULARIO 2: JUGADORES -->
+            <section class="form-section anim-up">
+                <form>
+                    <fieldset>
+                        <legend>JUGADORES</legend>
+
+                        <label for="jug-nombre">Escribe tu nombre:</label>
+                        <input type="text" id="jug-nombre" name="jug-nombre">
+
+                        <label for="jug-apellido">Escribe tu apellido:</label>
+                        <input type="text" id="jug-apellido" name="jug-apellido">
+
+                        <label for="jug-correo">Escribe tu correo:</label>
+                        <input type="email" id="jug-correo" name="jug-correo" placeholder="Escribe tu correo">
+
+                        <p>¿Qué valoración le das a esta publicación?</p>
+                        <div class="radio-group">
+                            <label><input type="radio" name="valoracion" value="0"> 0</label>
+                            <label><input type="radio" name="valoracion" value="1"> 1</label>
+                            <label><input type="radio" name="valoracion" value="2"> 2</label>
+                            <label><input type="radio" name="valoracion" value="3"> 3</label>
+                            <label><input type="radio" name="valoracion" value="4"> 4</label>
+                            <label><input type="radio" name="valoracion" value="5"> 5</label>
+                        </div>
+
+                        <p>¿Qué lenguaje has estudiado?</p>
+                        <div class="radio-group">
+                            <label><input type="radio" name="lenguaje" value="HTML"> HTML</label>
+                            <label><input type="radio" name="lenguaje" value="CSS"> CSS</label>
+                            <label><input type="radio" name="lenguaje" value="JS"> JavaScript</label>
+                        </div>
+
+                        <label for="alineacion">Selecciona tu alineación ideal:</label>
+                        <select id="alineacion" name="alineacion[]" size="5" multiple>
+                            <option value="messi">Messi</option>
+                            <option value="cr7">Cristiano Ronaldo</option>
+                            <option value="haaland">Haaland</option>
+                            <option value="modric">Modric</option>
+                            <option value="mbappe">Mbappé</option>
+                        </select>
+
+                        <label for="mejoras">¿Qué mejorarías del curso?</label>
+                        <textarea id="mejoras" name="mejoras" placeholder="Escribe aquí..." rows="5"></textarea>
+
+                        <button type="submit">Enviar</button>
+                    </fieldset>
+                </form>
+            </section>
+
+            <!-- FORMULARIO 3: RELLENAR -->
+            <section class="form-section anim-right">
+                <form>
+                    <fieldset>
+                        <legend>RELLENAR</legend>
+
+                        <p>Idiomas:</p>
+                        <label><input type="radio" name="idioma" value="ingles"> Inglés</label>
+                        <label><input type="radio" name="idioma" value="aleman"> Alemán</label>
+                        <label><input type="radio" name="idioma" value="frances"> Francés</label>
+
+                        <label for="dispositivo">Selecciona un dispositivo:</label>
+                        <select id="dispositivo" name="dispositivo">
+                            <option value="usb">USB</option>
+                            <option value="sdd">SDD</option>
+                            <option value="mouse">Mouse</option>
+                            <option value="teclado">Teclado</option>
+                        </select>
+
+                        <label for="rellenar-nombre">Nombres:</label>
+                        <input type="text" id="rellenar-nombre" name="rellenar-nombre">
+
+                        <label for="rellenar-apellido">Apellidos:</label>
+                        <input type="text" id="rellenar-apellido" name="rellenar-apellido">
+
+                        <fieldset>
+                            <legend>Indique sus preferencias</legend>
+                            <label for="genero_select">¿Con qué género te identificas?</label>
+                            <select name="genero_select" size="2" multiple>
+                                <option value="hombre">Hombre</option>
+                                <option value="mujer">Mujer</option>
+                            </select>
+
+                            <div class="radio-group">
+                                <label><input type="radio" name="genero_radio" value="hombre"> Hombre</label>
+                                <label><input type="radio" name="genero_radio" value="mujer"> Mujer</label>
+                            </div>
+
+                            <label for="nacimiento-preferencias">Fecha de nacimiento:</label>
+                            <input type="date" id="nacimiento-preferencias" name="nacimiento-preferencias">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><strong>Nombre y apellidos *</strong></legend>
+                            <input type="text" placeholder="Nombre">
+                            <input type="text" placeholder="Primer apellido">
+                            <input type="text" placeholder="Segundo apellido">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><strong>Dirección *</strong></legend>
+                            <input type="text" placeholder="Calle, número, piso, puerta">
+                            <input type="text" placeholder="Código postal">
+                            <input type="text" placeholder="Municipio">
+                            <select>
+                                <option>Provincia</option>
+                                <option>...</option>
+                            </select>
+                            <select>
+                                <option>País</option>
+                                <option>...</option>
+                            </select>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><strong>Email *</strong></legend>
+                            <input type="email">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend><strong>Teléfono *</strong></legend>
+                            <input type="tel" placeholder="Fijo">
+                            <input type="tel" placeholder="Móvil">
+                        </fieldset>
+
+                        <button type="submit">Enviar</button>
+                    </fieldset>
+                </form>
+            </section>
+        </div>
+    </main>
+
+</body>
+
+</html>
